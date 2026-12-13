@@ -1,4 +1,5 @@
 # omakasebsd.org
 
-Source of the [omakasebsd.org](https://omakasebsd.org) website, served with
-GitHub Pages from the `main` branch. Plain static HTML, no build step.
+This repository is generated. The source lives in `web/` of the
+omakasebsd/omakasebsd monorepo and is published here by its
+"Publish website" workflow. Edits made here will be overwritten.
