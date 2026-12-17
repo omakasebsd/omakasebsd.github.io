@@ -284,6 +284,7 @@ ol, ul { margin: 0; padding: 0; list-style: none; }
 .install-os p { font-size: .86rem; color: #cdd3ca; margin: 0 0 .8rem; }
 .install-cmd { margin: 0; padding: .9rem 1rem; background: var(--buffer); border: 1px solid var(--rule); font-family: inherit; font-size: .8rem; line-height: 1.55; color: var(--text); overflow-x: auto; white-space: pre; }
 .install-note { margin: 1.6rem 0 0; font-size: .84rem; color: var(--dim); max-width: none; }
+.install-note + .install-build { margin: 2.5rem 0 0; }
 
 /* footer */
 .foot { padding: 4rem var(--pad) 2.5rem; }
