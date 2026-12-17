@@ -181,7 +181,7 @@
     <li class="course play">
       <h3 class="course-name">Server</h3>
       <div class="course-body">
-        <p>The flavour without a GUI. It gets no X Window System sets and no desktop packages, only a few command line tools (btop, Crush, git, restic), and it starts sshd. Give it your ssh key, pasted or fetched from GitHub by user name, and ssh takes no passwords. For a data center machine without DHCP, the installer takes a fixed address, gateway and DNS servers.</p>
+        <p>The flavour without a GUI. It includes the libraries in <code>xbase</code> but no X server or desktop packages. It comes with a few command line tools (btop, Crush, git, restic) and starts sshd. Give it your ssh key, pasted or fetched from GitHub by user name, and ssh takes no passwords. For a data center machine without DHCP, the installer takes a fixed address, gateway and DNS servers.</p>
         <p>An encrypted root disk asks for its passphrase before there is any network, which hurts on a rented box. So a server can leave the system unencrypted, boot on its own and encrypt only <code>/data</code>, which <code>doas unlock-data</code> unlocks over ssh. Everything outside <code>/data</code>, including <code>/home</code> and <code>/var</code>, is then unencrypted. Full disk encryption stays the default.</p>
       </div>
       <span class="course-tag">now · tested in qemu</span>
@@ -309,7 +309,7 @@ sudo dd if=omakasebsd80.img of=/dev/rdiskN bs=1m</pre>
   <ol class="track">
     <li><span class="t-ver">0.1</span><span class="t-what">An image that boots in QEMU, installs encrypted single-disk or RAID 1C mirror, and passes automated boot tests.</span><span class="t-state">done</span></li>
     <li><span class="t-ver">0.1</span><span class="t-what">Full question front-end and wifi with bundled firmware, tested on real hardware.</span><span class="t-state">done</span></li>
-    <li><span class="t-ver">0.1</span><span class="t-what">A server flavour without X: sshd, ssh keys, a fixed network and <code>/data</code> unlocked over ssh.</span><span class="t-state">tested in qemu</span></li>
+    <li><span class="t-ver">0.1</span><span class="t-what">A server flavour without a desktop: sshd, ssh keys, a fixed network and <code>/data</code> unlocked over ssh.</span><span class="t-state">tested in qemu</span></li>
     <li class="t-now"><span class="t-ver">now</span><span class="t-what">The desktop layer: Hyprland, the Omarchy shell and signed packages at <code>pkg.omakasebsd.org</code> work. The rest of the Omarchy UI and a good set of default software are being filled in.</span><span class="t-state">in progress</span></li>
     <li><span class="t-ver">next</span><span class="t-what">A published install image, and a build server that makes compiling packages easier.</span><span class="t-state">being set up</span></li>
     <li class="t-later"><span class="t-ver">then</span><span class="t-what">Agent sandbox profiles (<code>pledge</code>/<code>unveil</code>) and a thinner base.</span><span class="t-state">planned</span></li>
